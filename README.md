@@ -1,4 +1,4 @@
 # ASX-Retail-Financial-Ratios-Benchmarking
 ### Dashboard Preview
-![Executive Benchmarking Dashboard](screenshots/executive_benchmarking.png)
-![Working Capital & Liquidity Dashboard](screenshots/working_capital_liquidity.png)
+![Executive Benchmarking Dashboard](<screenshots/Executive Benchmarking FY26.PNG>)
+![Working Capital & Liquidity Dashboard](<screenshots/Working Cap FY26.PNG>)
