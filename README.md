@@ -1,2 +1,4 @@
 # ASX-Retail-Financial-Ratios-Benchmarking
-Automated Python, SQLite, and Power BI financial ratios &amp; working capital benchmarking pipeline across 6 ASX-listed retailers (FY23–FY26).
+### Dashboard Preview
+![Executive Benchmarking Dashboard](screenshots/executive_benchmarking.png)
+![Working Capital & Liquidity Dashboard](screenshots/working_capital_liquidity.png)
