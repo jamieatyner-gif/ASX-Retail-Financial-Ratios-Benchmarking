@@ -19,6 +19,8 @@ Traditional ratio analysis often evaluates a single company in isolation. This p
 * **Superior Capital Efficiency:** **JB Hi-Fi (42.89% Pre-Tax ROIC)** and **Wesfarmers (30.71% Pre-Tax ROIC)** lead the peer group in capital returns, supported by conservative leverage (**0.43x** and **1.59x** Debt-to-Equity) and strong interest coverage (**242.3x** and **25.1x**).
 
 ### Dashboard Preview
+### Interactive Dashboard (Browser-Accessible)
+Explore both interactive dashboard pages directly in your browser on **[Tableau Public — ASX Retail Financial Ratios Benchmarking]([<paste-your-tableau-public-url-here](https://public.tableau.com/app/profile/jamie.tyner/viz/ASXRetailFinancialRatiosBenchmarking/ExecutiveBenchmarking)>)**.
 ![Executive Benchmarking Dashboard](<screenshots/Executive Benchmarking FY26.PNG>)
 ![Working Capital & Liquidity Dashboard](<screenshots/Working Cap FY26.PNG>)
 
