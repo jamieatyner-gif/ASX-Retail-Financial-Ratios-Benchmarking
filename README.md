@@ -1,4 +1,4 @@
-# ASX Retail Corporate Financial Health & Peer Benchmarking (Python, SQLite, Power BI)
+# ASX Retail Corporate Financial Health & Peer Benchmarking (Python, SQLite, Power BI, Tableau)
 
 An end-to-end financial analytics pipeline that extracts statutory financial statements for six major ASX-listed retailers, normalizes the accounting data in SQLite, computes 13 liquidity, profitability, leverage, and working capital ratios via SQL views, and visualizes peer benchmarks in Power BI.
 
@@ -18,14 +18,12 @@ Traditional ratio analysis often evaluates a single company in isolation. This p
 * **Liquidity Ratio Context:** Supermarket Current Ratios (**0.54x–0.56x**) reflect rapid stock turnover rather than liquidity distress, whereas specialty retailers maintain higher current buffers (**1.04x–1.17x**) to cover slower-moving inventory.
 * **Superior Capital Efficiency:** **JB Hi-Fi (42.89% Pre-Tax ROIC)** and **Wesfarmers (30.71% Pre-Tax ROIC)** lead the peer group in capital returns, supported by conservative leverage (**0.43x** and **1.59x** Debt-to-Equity) and strong interest coverage (**242.3x** and **25.1x**).
 
-### Dashboard Preview
 ### Interactive Dashboard (Browser-Accessible)
-Explore both interactive dashboard pages directly in your browser on **[Tableau Public — ASX Retail Financial Ratios Benchmarking]([<paste-your-tableau-public-url-here](https://public.tableau.com/app/profile/jamie.tyner/viz/ASXRetailFinancialRatiosBenchmarking/ExecutiveBenchmarking)>)**.
-![Executive Benchmarking Dashboard](<screenshots/Executive Benchmarking FY26.PNG>)
-![Working Capital & Liquidity Dashboard](<screenshots/Working Cap FY26.PNG>)
+Explore both interactive dashboard pages directly in your browser on **[Tableau Public — ASX Retail Financial Ratios Benchmarking](https://public.tableau.com/app/profile/jamie.tyner/viz/ASXRetailFinancialRatiosBenchmarking/ExecutiveBenchmarking)**.
 
 ## Repository Structure
 * `extract_asx_financials.py.ipynb` — Jupyter Notebook extracting ASX financial statements and building the SQLite database.
 * `create_ratios_view.sql` — SQLite view definition calculating 13 standardized financial ratios across FY23–FY26.
-* `ASX Retail Sector Benchmarking.pbix` — Interactive Power BI Desktop report.
+* `ASX Retail Sector Benchmarking.pbix` — Interactive 2-page Power BI Desktop report.
+* **[Tableau Public Interactive Dashboard](https://public.tableau.com/app/profile/jamie.tyner/viz/ASXRetailFinancialRatiosBenchmarking/ExecutiveBenchmarking)** — Browser-accessible 2-page interactive dashboard (`Executive Benchmarking` & `Working Capital & Liquidity`).
 * `/screenshots/` — High-resolution exports of Page 1 (`Executive Benchmarking`) and Page 2 (`Working Capital & Liquidity`).
